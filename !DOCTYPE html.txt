@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YaarWin Landing Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0fff0;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #008000;
+      color: white;
+      padding: 20px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 15px;
+      padding: 12px 25px;
+      background: #008000;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #006400;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    footer {
+      background: #222;
+      color: white;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to YaarWin</h1>
+    <p>Play & Earn Daily</p>
+  </header>
+
+  <section>
+    <h2>Games Available</h2>
+    <p>Colour Prediction • Aviator • Lottery • More</p>
+    <a href="https://yaarwin.org/#/register?invitationCode=186451307563" class="btn">YaarWin Register</a>
+    <a href="https://yaarwin.org/#/login" class="btn">Login</a>
+  </section>
+
+  <section>
+    <h2>Bonus Offer</h2>
+    <p>₹1600 Free on Registration!</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Raj Enterprises | Powered by YaarWin</p>
+  </footer>
+</body>
+</html>
